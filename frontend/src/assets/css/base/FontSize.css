@@ -1,0 +1,31 @@
+.text-h1 {
+  @apply text-[clamp(3rem,8vw,7rem)];
+}
+
+.text-h2 {
+  @apply text-[clamp(1.5rem,3vw,2.5rem)];
+}
+
+.text-h3 {
+  @apply text-[clamp(1.75rem,3.5vw,2.75rem)] font-semibold;
+}
+
+.text-h4 {
+  @apply text-[clamp(1.5rem,2.5vw,2rem)] font-semibold;
+}
+
+.text-h5 {
+  @apply text-xl font-medium;
+}
+
+.text-h6 {
+  @apply text-lg font-medium;
+}
+
+.text-body {
+  @apply text-[clamp(1rem,1.5vw,1.25rem)] font-normal leading-relaxed;
+}
+
+.text-small {
+  @apply text-sm font-normal text-gray-500;
+}

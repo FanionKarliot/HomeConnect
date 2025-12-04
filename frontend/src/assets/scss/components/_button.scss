@@ -1,0 +1,8 @@
+.cta-button {
+  background-color: $color-brand-secondary;
+  
+  &:hover {
+    background-color: $color-brand-secondary-hover;
+    box-shadow: 0 4px 6px rgba($color-brand-secondary, 0.4);
+  }
+}

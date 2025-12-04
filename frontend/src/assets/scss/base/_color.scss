@@ -1,0 +1,38 @@
+/* _variables.scss */
+
+// --- COULEURS PRIMAIRES ET SECONDAIRES (MARQUE) --- 
+ 
+// Primary: Bleu Paon (Teal) - #008080 
+$color-brand-primary: #008080; 
+$color-brand-primary-hover: #006666; 
+ 
+// Secondary (CTA): Orange Brûlé (Burnt Orange) - #CC5500 
+$color-brand-secondary: #CC5500; 
+$color-brand-secondary-hover: #A94700; 
+
+// Accent: Jaune Moutarde (Mustard Yellow) - #FFC30B 
+$color-accent: #FFC30B;
+
+// --- COULEURS NEUTRES (Fonds et Texte) --- 
+ 
+// Background Light: Gris Clair Chaud - #EAEAEA 
+$color-bg-light: #EAEAEA;
+$color-bg-white: #FFFFFF;
+ 
+// Texte Sombre 
+$color-text-dark: #333333;
+$color-text-light: #FFFFFF;
+ 
+// Bordures/Séparateurs 
+$color-border: #CCCCCC;
+
+// --- COULEURS DE STATUT (OPTIONNEL) --- 
+ 
+// Succès (Validation, Achat réussi) 
+$color-status-success: #4F7942; 
+ 
+// Erreur (Champs invalides, Échec de connexion) 
+$color-status-error: #D32F2F; 
+ 
+// Avertissement (Attention, Expire bientôt) 
+$color-status-warning: #FFA000;

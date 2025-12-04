@@ -1,0 +1,35 @@
+:root {
+  /* PRIMARY - Teal Premium (confiance, professionnalisme) */
+  --color-brand-primary: #0D9488;
+  --color-brand-primary-hover: #0B7C72;
+  --color-brand-primary-light: #D1FAE5;
+  
+  /* SECONDARY - Warm Amber (pour les propriétés en vedette) */
+  --color-brand-secondary: #D97706;
+  --color-brand-secondary-hover: #B45309;
+  --color-brand-secondary-light: #FEF3C7;
+  
+  /* ACCENT - Gold (appels à l'action subtils) */
+  --color-accent: #FBBF24;
+  --color-accent-light: #FEF08A;
+  
+  /* BACKGROUNDS */
+  --color-bg-primary: #FFFFFF;
+  --color-bg-secondary: #F9FAFB;
+  --color-bg-tertiary: #F3F4F6;
+  --color-bg-quaternary: #EBEDF0;
+  /* TEXT */
+  --color-text-primary: #111827;
+  --color-text-secondary: #6B7280;
+  --color-text-light: #FFFFFF;
+  
+  /* BORDER */
+  --color-border: #E5E7EB;
+  
+  /* STATUS */
+  --color-status-success: #059669;
+  --color-status-error: #DC2626;
+  --color-status-warning: #F59E0B;
+  --color-status-info: #0891B2;
+}
+

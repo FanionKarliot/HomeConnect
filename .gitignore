@@ -1,0 +1,19 @@
+## .gitignore pour le répertoire Racine (HomeConnect/)
+
+# Dossiers spécifiques créés à la racine si vous en avez
+# Par défaut, pas grand-chose est généré ici, car le travail se fait dans les sous-dossiers.
+
+# Fichiers de configuration sensibles si jamais ils étaient à la racine (rare)
+.env
+.DS_Store
+
+# Fichiers d'IDE ou de système d'exploitation qui pourraient apparaître dans la racine
+.idea/
+.vscode/
+
+# Ignore les dossiers de dépendances au cas où ils seraient créés accidentellement à la racine
+/node_modules
+/vendor
+
+# Fichiers logs
+*.log

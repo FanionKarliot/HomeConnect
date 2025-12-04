@@ -1,0 +1,11 @@
+.font-playfair {
+    font-family: 'Playfair Display', 'serif';
+}
+
+@font-face {
+    font-family: felix;
+    src: url('../../fonts/FELIXTI.TTF');
+}
+.font-felix {
+    font-family: felix;
+}
